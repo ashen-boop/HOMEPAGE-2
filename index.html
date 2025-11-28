@@ -1,0 +1,330 @@
+<!-- COMPLETE CORNER LIGHT GALLERY -->
+<div class="corner-gallery">
+    <div class="gallery-track">
+        <!-- Traditional Frame -->
+        <div class="corner-card" id="traditionalFrameBtn">
+            <div class="corner-lights">
+                <div class="corner top-left"></div>
+                <div class="corner top-right"></div>
+                <div class="corner bottom-left"></div>
+                <div class="corner bottom-right"></div>
+            </div>
+            <div class="image-container">
+                <img src="https://i.postimg.cc/5N5X4pPN/1.png" alt="Traditional Frame">
+            </div>
+            <div class="frame-name">Traditional</div>
+        </div>
+
+        <!-- Mount Frame -->
+        <div class="corner-card" id="mountFramesBtn">
+            <div class="corner-lights">
+                <div class="corner top-left"></div>
+                <div class="corner top-right"></div>
+                <div class="corner bottom-left"></div>
+                <div class="corner bottom-right"></div>
+            </div>
+            <div class="image-container">
+                <img src="https://i.postimg.cc/kgnBB8z3/17.png" alt="Mount Frame">
+            </div>
+            <div class="frame-name">Mount</div>
+        </div>
+
+        <!-- Plymount Frame -->
+        <div class="corner-card" id="plymountFrameBtn">
+            <div class="corner-lights">
+                <div class="corner top-left"></div>
+                <div class="corner top-right"></div>
+                <div class="corner bottom-left"></div>
+                <div class="corner bottom-right"></div>
+            </div>
+            <div class="image-container">
+                <img src="https://i.postimg.cc/zXwyzpdV/Whats-App-Image-2025-07-03-at-20-53-41-5.jpg" alt="Plymount Frame">
+            </div>
+            <div class="frame-name">Plymount</div>
+        </div>
+
+        <!-- Embossed Frame -->
+        <div class="corner-card" id="embossedFrameBtn">
+            <div class="corner-lights">
+                <div class="corner top-left"></div>
+                <div class="corner top-right"></div>
+                <div class="corner bottom-left"></div>
+                <div class="corner bottom-right"></div>
+            </div>
+            <div class="image-container">
+                <img src="https://i.postimg.cc/3JfTxnZn/6.png" alt="Embossed Frame">
+            </div>
+            <div class="frame-name">Embossed</div>
+        </div>
+
+        <!-- Compound Frame -->
+        <div class="corner-card" id="compoundFrameBtn">
+            <div class="corner-lights">
+                <div class="corner top-left"></div>
+                <div class="corner top-right"></div>
+                <div class="corner bottom-left"></div>
+                <div class="corner bottom-right"></div>
+            </div>
+            <div class="image-container">
+                <img src="https://i.postimg.cc/3JfTxnZ1/4.png" alt="Compound Frame">
+            </div>
+            <div class="frame-name">Compound</div>
+        </div>
+
+        <!-- Display Frame -->
+        <div class="corner-card" id="displayFrameBtn">
+            <div class="corner-lights">
+                <div class="corner top-left"></div>
+                <div class="corner top-right"></div>
+                <div class="corner bottom-left"></div>
+                <div class="corner bottom-right"></div>
+            </div>
+            <div class="image-container">
+                <img src="https://i.postimg.cc/43yy1GXx/white-frame-1-copy.png" alt="Display Frame">
+            </div>
+            <div class="frame-name">Display</div>
+        </div>
+    </div>
+</div>
+
+<style>
+.corner-gallery {
+    width: 100%;
+    padding: 80px 0;
+    background: transparent;
+}
+
+.gallery-track {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    padding: 80px 50px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scroll-snap-type: x mandatory;
+}
+
+.corner-card {
+    flex: 0 0 auto;
+    width: 300px;
+    cursor: pointer;
+    scroll-snap-align: center;
+    transition: all 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    position: relative;
+}
+
+.corner-lights {
+    position: absolute;
+    top: -6px;
+    left: -6px;
+    right: -6px;
+    bottom: -6px;
+    pointer-events: none;
+    z-index: 2;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+.corner {
+    position: absolute;
+    width: 20px;
+    height: 20px;
+}
+
+.top-left { 
+    top: 0; 
+    left: 0; 
+    border-top: 2px solid transparent;
+    border-left: 2px solid transparent;
+    border-radius: 6px 0 0 0;
+}
+
+.top-right { 
+    top: 0; 
+    right: 0; 
+    border-top: 2px solid transparent;
+    border-right: 2px solid transparent;
+    border-radius: 0 6px 0 0;
+}
+
+.bottom-left { 
+    bottom: 0; 
+    left: 0; 
+    border-bottom: 2px solid transparent;
+    border-left: 2px solid transparent;
+    border-radius: 0 0 0 6px;
+}
+
+.bottom-right { 
+    bottom: 0; 
+    right: 0; 
+    border-bottom: 2px solid transparent;
+    border-right: 2px solid transparent;
+    border-radius: 0 0 6px 0;
+}
+
+.image-container {
+    width: 100%;
+    height: 380px;
+    border-radius: 4px;
+    overflow: hidden;
+    background: transparent;
+    transition: all 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    position: relative;
+    z-index: 1;
+}
+
+.image-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: all 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    border-radius: 4px;
+}
+
+.frame-name {
+    font-family: 'TT Ramillas', serif;
+    font-size: 18px;
+    font-weight: 400;
+    color: #666;
+    text-align: center;
+    margin-top: 25px;
+    letter-spacing: 1px;
+    transition: all 0.6s ease;
+}
+
+/* Corner color animation - ONLY FOR SELECTED */
+.corner-card.selected .corner-lights {
+    opacity: 1;
+}
+
+.corner-card.selected .top-left {
+    animation: colorTopLeft 3s infinite linear;
+}
+
+.corner-card.selected .top-right {
+    animation: colorTopRight 3s infinite linear;
+}
+
+.corner-card.selected .bottom-left {
+    animation: colorBottomLeft 3s infinite linear;
+}
+
+.corner-card.selected .bottom-right {
+    animation: colorBottomRight 3s infinite linear;
+}
+
+@keyframes colorTopLeft {
+    0%, 25% { border-color: #667eea; }
+    26%, 50% { border-color: #764ba2; }
+    51%, 75% { border-color: #f093fb; }
+    76%, 100% { border-color: #4facfe; }
+}
+
+@keyframes colorTopRight {
+    0%, 25% { border-color: #764ba2; }
+    26%, 50% { border-color: #f093fb; }
+    51%, 75% { border-color: #4facfe; }
+    76%, 100% { border-color: #667eea; }
+}
+
+@keyframes colorBottomLeft {
+    0%, 25% { border-color: #f093fb; }
+    26%, 50% { border-color: #4facfe; }
+    51%, 75% { border-color: #667eea; }
+    76%, 100% { border-color: #764ba2; }
+}
+
+@keyframes colorBottomRight {
+    0%, 25% { border-color: #4facfe; }
+    26%, 50% { border-color: #667eea; }
+    51%, 75% { border-color: #764ba2; }
+    76%, 100% { border-color: #f093fb; }
+}
+
+/* Center scaling with image enlargement - ONLY FOR SELECTED */
+.corner-card.selected {
+    transform: scale(1.2);
+}
+
+.corner-card.selected .image-container {
+    transform: scale(1.1);
+}
+
+.corner-card.selected .image-container img {
+    transform: scale(1.15);
+}
+
+.corner-card.selected .frame-name {
+    font-size: 20px;
+    color: #000;
+    font-weight: 500;
+    transform: translateY(10px);
+}
+
+/* Scrollbar */
+.gallery-track::-webkit-scrollbar {
+    height: 6px;
+}
+
+.gallery-track::-webkit-scrollbar-track {
+    background: rgba(0,0,0,0.1);
+    border-radius: 3px;
+}
+
+.gallery-track::-webkit-scrollbar-thumb {
+    background: linear-gradient(90deg, #667eea, #764ba2);
+    border-radius: 3px;
+}
+</style>
+
+<script>
+// Selection with corner lights for all products
+const cards = document.querySelectorAll('.corner-card');
+const track = document.querySelector('.gallery-track');
+
+function updateSelection() {
+    const trackRect = track.getBoundingClientRect();
+    const trackCenter = trackRect.left + trackRect.width / 2;
+    
+    let closestCard = null;
+    let minDistance = Infinity;
+    
+    cards.forEach(card => {
+        const cardRect = card.getBoundingClientRect();
+        const cardCenter = cardRect.left + cardRect.width / 2;
+        const distanceFromCenter = Math.abs(cardCenter - trackCenter);
+        
+        if (distanceFromCenter < minDistance) {
+            minDistance = distanceFromCenter;
+            closestCard = card;
+        }
+        
+        card.classList.remove('selected');
+    });
+    
+    if (closestCard && minDistance < 150) {
+        closestCard.classList.add('selected');
+    }
+}
+
+track.addEventListener('scroll', updateSelection);
+
+// Also allow click selection
+cards.forEach(card => {
+    card.addEventListener('click', function() {
+        cards.forEach(c => c.classList.remove('selected'));
+        this.classList.add('selected');
+        
+        // Center the clicked card
+        this.scrollIntoView({
+            behavior: 'smooth',
+            block: 'nearest',
+            inline: 'center'
+        });
+    });
+});
+
+// Initial selection
+updateSelection();
+</script>
